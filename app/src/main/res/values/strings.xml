@@ -1,0 +1,43 @@
+<resources>
+    <string name="app_name">影片搜索</string>
+
+    <!-- 搜索相关 -->
+    <string name="search_hint">搜索影片...</string>
+    <string name="search_button">搜索</string>
+    <string name="search_empty">搜索您喜欢的影片</string>
+    <string name="search_no_results">未找到相关影片</string>
+    <string name="loading">加载中...</string>
+
+    <!-- 错误信息 -->
+    <string name="error_network">网络连接错误</string>
+    <string name="error_unknown">未知错误</string>
+    <string name="error_no_results">未找到相关影片，请尝试其他关键词</string>
+
+    <!-- 电影详情页面 -->
+    <string name="movie_poster">影片海报</string>
+    <string name="movie_title">影片标题</string>
+    <string name="movie_year">年份</string>
+    <string name="movie_rated">分级</string>
+    <string name="movie_runtime">时长</string>
+    <string name="movie_genre">类型</string>
+    <string name="movie_plot">剧情简介</string>
+    <string name="movie_plot_loading">剧情简介加载中…</string>
+    <string name="movie_details">详细信息</string>
+    <string name="movie_director">导演</string>
+    <string name="movie_actors">演员</string>
+    <string name="movie_rating">评分</string>
+    <string name="movie_language">语言</string>
+    <string name="movie_country">国家</string>
+    <string name="movie_awards">奖项</string>
+    <string name="loading_more">加载中...</string>
+    <string name="browse_history">浏览记录</string>
+    <string name="no_browse_history">暂无浏览记录</string>
+    <string name="clear_all_history">清空所有记录</string>
+    <string name="delete_history">删除记录</string>
+    <string name="clear_history_confirm">确定要清空所有浏览记录吗？</string>
+    <string name="delete_history_confirm">确定要删除这条浏览记录吗？</string>
+    <!-- 默认值 -->
+    <string name="not_set">未设置</string>
+    <string name="loading_text">加载中…</string>
+    <string name="retry">重试</string>
+</resources>
